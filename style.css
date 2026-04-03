@@ -1,0 +1,492 @@
+* {
+    margin: 0%;
+    padding: 0%;
+     transition: 0.3s ease;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.3rem;
+  background-color: black;
+  box-shadow: 0 0 20px cyan;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: cyan;
+  font-size: 2em;
+  font-weight: bold;
+  text-shadow: 0 0 10px cyan;
+}
+@media screen and (max-width: 400px) {
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 0.8rem;
+    gap: 8px;
+  }
+
+  .logo {
+    font-size: 1.5em;
+    text-align: center;
+  }
+
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.25em;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: cyan;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2%;
+  background: cyan;
+  transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+body {
+    background-color: rgb(30, 88, 2);
+}
+header{
+    display: flex;
+     align-items: center;
+    background-color: black;
+}
+header h1 {
+    display: flex;
+    align-items: center;
+     margin:1.8em;
+     
+    justify-content: center;
+    color: white;
+    font-size: 70px;
+    transition: 0.3s ease;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 20px;
+    text-decoration: none;
+    text-shadow: 0 0 30px white;
+
+}
+header img {
+      display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+  border: 7px solid black;
+
+    box-shadow: 
+    
+    0 0 30px yellow,
+    0 0 40px green,
+    0 0 50px blue;;
+  
+
+    margin-left: 1em;
+width:55%;
+border-radius: 20px;
+transition: 0.3s ease;
+}
+header img:hover {
+    transform: scale(1.1);
+}
+header h1:hover {
+color:  rgb(55, 166, 4) ;
+transform: scale(1.1);
+transform: translateY(-10px);
+}
+header h1::after {
+    content: "";
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%; 
+    bottom: -5px;        
+    width: 0;
+    height: 7px;
+    background-color:yellowgreen;
+    transition: 0.4s ease;
+    border-radius: 20px;
+}
+header h1:hover::after {
+    width: 100%;
+}
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+  
+}
+.hero p {
+    font-size: 25px;
+    font-weight: 600;
+   
+    margin: auto;
+      color: cyan;
+      background-color: black;
+      
+      padding: 2rem;
+    text-shadow: 0 0 30px white;
+
+      border: 3px solid white;
+      border-radius: 20%;
+           box-shadow: 
+    
+    0 0 40px black;
+
+}
+.hero h3 {
+          font-size: 35px;
+      justify-content: center;align-items: center;
+      color: cyan;
+      width: 9%;
+      padding: 2rem;
+    margin-top: 25px;
+    border: 3px solid white;
+    background-color: black;
+    border-radius: 25px;
+    text-shadow: 0 0 30px white;
+     box-shadow: 
+    
+    0 0 40px black;
+    transition: 0.3s ease;
+
+
+}
+
+
+.hero h3:hover {
+    transform: scale(1.1);
+
+}
+.grid-contaniers {
+   display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction: row;
+   gap: 10em;
+    text-align: center;
+    margin: auto;
+    padding: 2em;
+    flex-wrap: wrap;
+    width: 100% auto;
+    height: auto;
+}
+
+.grid-contaniers a {
+    font-weight: 900;
+    text-decoration: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+     box-shadow: 
+    
+    0 0 40px black;
+    transition: 0.3s ease;
+}
+
+
+.grid-contaniers a:hover {
+transform: scale(1.2);
+box-shadow: 0 0 40px rgb(255, 221, 0);
+
+}
+
+.grid-contaniers h2 {
+    margin-left: 10vh;
+            font-size: 35px;
+      justify-content: center;align-items: center;
+      color: cyan;
+      width: 9%;
+      padding: 12px 40px;
+    margin-top: 25px;
+    border: 3px solid white;
+    background-color: black;
+    border-radius: 25px;
+    text-shadow: 0 0 30px white;
+     box-shadow: 
+    
+    0 0 40px black;
+    transition: 0.3s ease;
+
+
+}
+.grid-contaniers h2:hover {
+    transform: scale(1.1);
+
+}
+
+
+.lion span {
+    color: black;
+    font-size: 2em;
+    transition: 0.3s ease;
+    
+}
+.lion span:hover {
+color: aquamarine;
+}
+.Giraffes span {
+    color: black;
+    font-size:2em ;
+    transition: 0.3s ease;
+}
+.Giraffes span:hover {
+color: rgb(251, 255, 0);
+}
+.Pandas span {
+    color: rgb(55, 255, 0);
+    font-size: 2em;
+    transition: 0.3s ease;
+}
+.Pandas span:hover {
+color: rgb(2, 0, 0);
+}
+.Tigers span {
+    color: rgb(0, 0, 0);
+    font-size: 2em;
+    transition: 0.3s ease;
+}
+.Tigers span:hover {
+color: rgb(255, 247, 0);
+}
+
+
+
+
+.lion {
+background-image: url(./Screenshot\ 2026-03-30\ 011940.png);
+  background-color: black;
+  height: 41vh;
+  background-size: cover;
+background-position: center;
+  
+  width: 20%;
+  border: 7px solid black;
+}
+.Giraffes {
+      font-size: 30px;
+       background-image: url(./Screenshot\ 2026-03-30\ 012541.png);
+  background-color: black;
+  height: 41vh;
+  width: 20%;
+  border: 7px solid black;
+
+  background-size: cover;
+background-position: center;
+}
+
+.Pandas {
+       font-size: 30px;
+background-image: url(./Screenshot\ 2026-03-30\ 015448.png);
+
+  background-color: black;
+  height: 41vh;
+  border: 7px solid black;
+
+  background-size: cover;
+background-position: center;
+  width: 20%;
+}
+.Tigers {
+       font-size: 30px;
+background-image: url(./Screenshot\ 2026-03-30\ 015659.png);
+
+  background-color: black;
+  height: 41vh;
+  background-size: cover;
+background-position: center;
+  width: 20%;
+  border: 7px solid black;
+
+}
+.click {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.click h2 {
+       font-size: 35px;
+      justify-content: center;align-items: center;
+      color: cyan;
+      width: 100% auto;
+      padding: 1em;
+    margin: 1em;
+    border: 3px solid white;
+    background-color: black;
+    border-radius: 25px;
+    text-shadow: 0 0 30px white;
+     box-shadow: 
+    
+    0 0 40px black;
+    transition: 0.3s ease;
+
+}
+.click h2:hover {
+    transform: scale(1.1);
+
+}
+
+
+
+.hero h2 {
+      font-size: 35px;
+      justify-content: center;align-items: center;
+      color: cyan;
+      width: 20%;
+      padding: 1em;
+    margin-top: 1em;
+    border: 3px solid white;
+    background-color: black;
+    border-radius: 25px;
+    text-shadow: 0 0 30px white;
+     box-shadow: 
+    
+    0 0 40px black;
+    transition: 0.3s ease;
+}
+.hero h2:hover {
+    transform: scale(1.1);
+
+}
+
+.divide {
+   
+     border: none;
+    height: 2px;
+    
+    /* margin: 25px auto; */
+    background: cyan;
+    box-shadow: 0 0 10px cyan, 0 0 20px cyan;
+
+}
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+     color: white;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+footer:hover {
+    transform: scale(1.03);
+    color: aquamarine;
+}
+@media screen and (max-width: 400px) {
+
+  /* NAV LINKS */
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .nav-links a {
+    font-size: 1em;
+  }
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header img {
+    width: 85%;
+    margin: 1em auto;
+  }
+
+  header h1 {
+    font-size: 35px;
+    margin: 1em 0;
+  }
+
+  /* HERO */
+  .hero {
+    gap: 1.5rem;
+  }
+
+  .hero p {
+    font-size: 18px;
+    padding: 1em;
+    width: 90%;
+  }
+
+  .hero h2 {
+    width: 85%;
+    font-size: 22px;
+  }
+
+  .hero h3 {
+    width: 60%;
+    font-size: 22px;
+    padding: 1em;
+  }
+
+  /* GRID */
+  .grid-contaniers {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1em;
+  }
+
+  .lion, .Giraffes, .Pandas, .Tigers {
+    width: 85%;
+    height: 200px;
+  }
+
+  .lion span,
+  .Giraffes span,
+  .Pandas span,
+  .Tigers span {
+    font-size: 1.4em;
+  }
+
+  /* CLICK TEXT */
+  .click h2 {
+    font-size: 22px;
+    width: 90%;
+  }
+
+  /* FIX INVALID WIDTHS */
+  .grid-contaniers {
+    width: 100%;
+  }
+
+  .click h2 {
+    width: 90%;
+  }
+
+}
+
+
